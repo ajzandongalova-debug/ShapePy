@@ -26,6 +26,15 @@ def process_sequence(sequence):
     print(f"Длина: {len(sequence)}")
     print(f"Первый элемент: {sequence[0]}")
 
+
+my_shape = Circle(10)
+print(my_shape.area())
+my_shape2 = Rectangle(10, 2)
+print(my_shape2.area())
+
+print_area(my_shape2)
+print_area(my_shape)
+
 # Пример имитации перегрузки методов
 class Calculator:
     def add(self, *args):
